@@ -1,0 +1,162 @@
+[
+  {
+    "label": "red_book",
+    "location": [
+      400.0,
+      75.0,
+      105.0
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      400.0,
+      75.0,
+      105.0
+    ],
+    "bounds_extent": [
+      11.0,
+      4.0,
+      15.0
+    ],
+    "present": true
+  },
+  {
+    "label": "blue_book",
+    "location": [
+      400.0,
+      120.0,
+      105.0
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      400.0,
+      120.0,
+      105.0
+    ],
+    "bounds_extent": [
+      11.0,
+      4.0,
+      15.0
+    ],
+    "present": true
+  },
+  {
+    "label": "yellow_box",
+    "location": [
+      400.0,
+      165.0,
+      144.0
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      400.0,
+      165.0,
+      144.0
+    ],
+    "bounds_extent": [
+      12.5,
+      12.5,
+      9.0
+    ],
+    "present": true
+  },
+  {
+    "label": "purple_vase",
+    "location": [
+      400.0,
+      120.0,
+      60.0
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      400.0,
+      120.0,
+      60.0
+    ],
+    "bounds_extent": [
+      7.0,
+      7.0,
+      15.0
+    ],
+    "present": true
+  },
+  {
+    "label": "green_mug",
+    "location": [
+      300.0,
+      320.0,
+      92.0
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      300.0,
+      320.0,
+      92.0
+    ],
+    "bounds_extent": [
+      6.0,
+      6.0,
+      7.0
+    ],
+    "present": true
+  },
+  {
+    "label": "pink_cone",
+    "location": [
+      345.0,
+      320.0,
+      97.5
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      345.0,
+      320.0,
+      97.49999809265137
+    ],
+    "bounds_extent": [
+      10.0,
+      10.0,
+      12.499998092651367
+    ],
+    "present": true
+  },
+  {
+    "label": "orange_ball",
+    "location": [
+      300.0,
+      354.99999931335446,
+      94.0
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      300.0,
+      355.0,
+      94.0
+    ],
+    "bounds_extent": [
+      9.0,
+      9.0,
+      9.0
+    ],
+    "present": true
+  },
+  {
+    "label": "teal_box",
+    "location": [
+      330.0,
+      160.0,
+      25.0
+    ],
+    "yaw": 0.0,
+    "bounds_center": [
+      330.0,
+      160.0,
+      25.0
+    ],
+    "bounds_extent": [
+      15.0,
+      15.0,
+      15.0
+    ],
+    "present": true
+  }
+]

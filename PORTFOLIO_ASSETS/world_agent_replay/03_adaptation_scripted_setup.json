@@ -1,0 +1,93 @@
+{
+ "ops": [
+  {
+   "op": "move",
+   "id": "side_table",
+   "pos": [
+    400.0,
+    200.0
+   ]
+  },
+  {
+   "op": "add",
+   "type": "low_shelf",
+   "id": "nook_left",
+   "pos": [
+    132.5,
+    72.5
+   ],
+   "size": [
+    35,
+    145.0,
+    90
+   ]
+  },
+  {
+   "op": "add",
+   "type": "low_shelf",
+   "id": "nook_right",
+   "pos": [
+    367.5,
+    72.5
+   ],
+   "size": [
+    35,
+    145.0,
+    90
+   ]
+  },
+  {
+   "op": "add",
+   "type": "low_shelf",
+   "id": "nook_front",
+   "pos": [
+    280.0,
+    160.0
+   ],
+   "size": [
+    140.0,
+    35,
+    90
+   ]
+  },
+  {
+   "op": "add",
+   "type": "item",
+   "id": "threshold",
+   "pos": [
+    180.0,
+    160.0
+   ],
+   "z": 0,
+   "size": [
+    60,
+    25,
+    25
+   ]
+  }
+ ],
+ "summary": {
+  "reuse": 1,
+  "add": 4,
+  "remove": 0,
+  "edit": 0,
+  "reuse_ids": [
+   "side_table"
+  ],
+  "add_ids": [
+   "nook_left",
+   "nook_right",
+   "nook_front",
+   "threshold"
+  ],
+  "remove_ids": [],
+  "edit_ids": []
+ },
+ "text": [
+  "move 'side_table' [382.5, 32.5] -> [400, 200]",
+  "add low_shelf 'nook_left' at [132.5, 72.5]",
+  "add low_shelf 'nook_right' at [367.5, 72.5]",
+  "add low_shelf 'nook_front' at [280, 160]",
+  "add item 'threshold' at [180, 160]"
+ ]
+}

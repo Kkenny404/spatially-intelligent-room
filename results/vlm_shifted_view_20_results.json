@@ -1,0 +1,137 @@
+[
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_000"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_001"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_002"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_003"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_004"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_005"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_006"
+  },
+  {
+    "kind": "none",
+    "correct": false,
+    "false_positives": 1,
+    "trial": "trial_007"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_008"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_009"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_010"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_011"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_012"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_013"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_014"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_015"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_016"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_017"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_018"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_019"
+  }
+]

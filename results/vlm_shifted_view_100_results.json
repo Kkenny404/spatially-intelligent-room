@@ -1,0 +1,688 @@
+[
+  {
+    "kind": "none",
+    "correct": false,
+    "false_positives": 1,
+    "trial": "trial_000"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_001"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_002"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_003"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_004"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_005"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_006"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_007"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_008"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_009"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_010"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_011"
+  },
+  {
+    "kind": "none",
+    "correct": false,
+    "false_positives": 1,
+    "trial": "trial_012"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_013"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_014"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_015"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_016"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_017"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_018"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_019"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_020"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_021"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_022"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_023"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_024"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_025"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_026"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_027"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_028"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_029"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_030"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_031"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_032"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_033"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_034"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_035"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_036"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_037"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_038"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_039"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_040"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_041"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_042"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_043"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_044"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_045"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_046"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_047"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_048"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_049"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_050"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_051"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_052"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_053"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_054"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_055"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_056"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_057"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_058"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_059"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_060"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_061"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_062"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_063"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_064"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_065"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_066"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_067"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_068"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_069"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_070"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_071"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_072"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_073"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_074"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_075"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_076"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_077"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_078"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_079"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_080"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_081"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_082"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_083"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_084"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_085"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_086"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_087"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_088"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_089"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_090"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_091"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_092"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_093"
+  },
+  {
+    "kind": "remove",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_094"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_095"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_096"
+  },
+  {
+    "kind": "none",
+    "correct": true,
+    "false_positives": 0,
+    "trial": "trial_097"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_098"
+  },
+  {
+    "kind": "move",
+    "correct": true,
+    "object_found": true,
+    "false_positives": 0,
+    "trial": "trial_099"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "changes": [
+    {
+      "object": "teal_box",
+      "type": "move",
+      "evidence": "Compared with the shelf, the teal box now sits further right and closer to the shelf base. The other objects keep the same positions relative to their furniture."
+    }
+  ],
+  "raw": "{\"changes\": [{\"object\": \"teal_box\", \"type\": \"move\", \"evidence\": \"Compared with the shelf, the teal box now sits further right and closer to the shelf base. The other objects keep the same positions relative to their furniture.\"}]}"
+}

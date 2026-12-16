@@ -1,0 +1,28 @@
+{
+ "created": "2026-12-15T02:26:25",
+ "stages": [
+  {
+   "name": "creation",
+   "index": 1,
+   "status": "done",
+   "dir": "steps/1_creation",
+   "spec_version": 1
+  },
+  {
+   "name": "editing",
+   "index": 2,
+   "status": "done",
+   "dir": "steps/2_editing",
+   "spec_version": 2
+  },
+  {
+   "name": "adaptation",
+   "index": 3,
+   "status": "done",
+   "dir": "steps/3_adaptation",
+   "spec_version": 4
+  }
+ ],
+ "chain": "replay",
+ "finished": "2026-12-15T02:26:39"
+}

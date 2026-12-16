@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" role="img" aria-labelledby="title desc">
+  <title id="title">Two independent research directions in the UE5 project</title>
+  <desc id="desc">The existing UE5 room supports a VLM perception and body experiment path and a separate structured World Agent editing path. Perception does not update Room Spec, and edited Room Specs do not rebuild the UE5 scene.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#475569"/></marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #1e293b; }
+      .title { font-size: 28px; font-weight: 700; }
+      .subtitle { font-size: 17px; fill: #475569; }
+      .heading { font-size: 19px; font-weight: 700; }
+      .label { font-size: 17px; }
+      .small { font-size: 14px; fill: #475569; }
+      .box { fill: white; stroke: #94a3b8; stroke-width: 2; rx: 14; }
+      .blue { fill: #eff6ff; stroke: #3b82f6; }
+      .green { fill: #f0fdf4; stroke: #22c55e; }
+      .line { stroke: #475569; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .future { stroke: #f97316; stroke-width: 2.5; stroke-dasharray: 8 6; fill: none; }
+    </style>
+  </defs>
+  <rect width="1200" height="580" fill="#f8fafc"/>
+  <text class="title" x="50" y="52">UE5 spatial intelligence project</text>
+  <text class="subtitle" x="50" y="83">Two independent paths in one experimental room</text>
+
+  <rect class="box" x="465" y="108" width="270" height="70"/>
+  <text class="heading" x="600" y="137" text-anchor="middle">Existing UE5 room</text>
+  <text class="small" x="600" y="160" text-anchor="middle">fixed builder and saved captures</text>
+  <path class="line" d="M465 143 H278 V215"/>
+  <path class="line" d="M735 143 H922 V215"/>
+
+  <rect class="box blue" x="50" y="215" width="460" height="266"/>
+  <text class="heading" x="280" y="250" text-anchor="middle">1. Perception and body experiments</text>
+  <rect class="box" x="84" y="274" width="175" height="63"/>
+  <text class="label" x="171" y="301" text-anchor="middle">Before / after</text>
+  <text class="small" x="171" y="321" text-anchor="middle">UE5 screenshots</text>
+  <rect class="box" x="303" y="274" width="175" height="63"/>
+  <text class="label" x="390" y="301" text-anchor="middle">VLM judgments</text>
+  <text class="small" x="390" y="321" text-anchor="middle">change and affordance</text>
+  <path class="line" d="M259 305 H299"/>
+  <rect class="box" x="110" y="375" width="340" height="70"/>
+  <text class="label" x="280" y="402" text-anchor="middle">Scores, ground truth audit,</text>
+  <text class="label" x="280" y="425" text-anchor="middle">viewpoint false positives</text>
+  <path class="line" d="M390 337 V369"/>
+
+  <rect class="box green" x="690" y="215" width="460" height="266"/>
+  <text class="heading" x="920" y="250" text-anchor="middle">2. Structured World Agent editing</text>
+  <rect class="box" x="719" y="274" width="170" height="63"/>
+  <text class="label" x="804" y="301" text-anchor="middle">Room Spec</text>
+  <text class="small" x="804" y="321" text-anchor="middle">structured state</text>
+  <rect class="box" x="947" y="274" width="170" height="63"/>
+  <text class="label" x="1032" y="301" text-anchor="middle">LLM plan</text>
+  <text class="small" x="1032" y="321" text-anchor="middle">structured ops</text>
+  <path class="line" d="M889 305 H943"/>
+  <rect class="box" x="744" y="375" width="352" height="70"/>
+  <text class="label" x="920" y="402" text-anchor="middle">Deterministic validation,</text>
+  <text class="label" x="920" y="425" text-anchor="middle">Spec, logs, and plots</text>
+  <path class="line" d="M1032 337 V369"/>
+
+  <path class="future" d="M510 347 H690"/>
+  <text class="small" x="600" y="336" text-anchor="middle">future: visual state update</text>
+  <path class="future" d="M920 481 V515 H600 V178"/>
+  <text class="small" x="600" y="546" text-anchor="middle">future: apply edited Spec back to UE5 and observe the result</text>
+</svg>

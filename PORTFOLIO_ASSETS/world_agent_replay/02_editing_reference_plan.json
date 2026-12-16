@@ -1,0 +1,27 @@
+{
+ "stage": "editing",
+ "source": "reference:specs/plans/editing.json",
+ "attempt": 1,
+ "plan": {
+  "notes": "Guest bed for the weekend: the sofa is repurposed as a bed, the coffee table moves to the far side of the room, and the side table stays as a bedside table.",
+  "ops": [
+   {
+    "op": "repurpose",
+    "id": "sofa",
+    "role": "guest bed for the weekend",
+    "capabilities": [
+     "lie_down",
+     "place_items"
+    ]
+   },
+   {
+    "op": "move",
+    "id": "coffee",
+    "pos": [
+     330,
+     250
+    ]
+   }
+  ]
+ }
+}

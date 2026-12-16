@@ -1,0 +1,190 @@
+{
+ "stage": "adaptation",
+ "index": 3,
+ "chain": "replay",
+ "request": "The household has built a sleeping nook for the guest: three low shelves around\nthe sofa bed, one 60 cm entrance, and a 25 cm box lying across that entrance as a threshold. The child\ncan no longer get into the nook. Keep the nook exactly as it is built (the shelves and their gap are\ndeliberate) and make the sleeping place reachable for the child again, reusing what is there instead\nof buying something new. An adult must still get in as well.",
+ "targets": [
+  {
+   "body": "adult",
+   "name": "the sleeping nook",
+   "at": [
+    210.0,
+    115.0
+   ]
+  },
+  {
+   "body": "child",
+   "name": "the sleeping nook",
+   "at": [
+    210.0,
+    115.0
+   ]
+  }
+ ],
+ "plan_source": "reference:specs/plans/adaptation.json",
+ "setup": {
+  "ops": [
+   {
+    "op": "move",
+    "id": "side_table",
+    "pos": [
+     400.0,
+     200.0
+    ]
+   },
+   {
+    "op": "add",
+    "type": "low_shelf",
+    "id": "nook_left",
+    "pos": [
+     132.5,
+     72.5
+    ],
+    "size": [
+     35,
+     145.0,
+     90
+    ]
+   },
+   {
+    "op": "add",
+    "type": "low_shelf",
+    "id": "nook_right",
+    "pos": [
+     367.5,
+     72.5
+    ],
+    "size": [
+     35,
+     145.0,
+     90
+    ]
+   },
+   {
+    "op": "add",
+    "type": "low_shelf",
+    "id": "nook_front",
+    "pos": [
+     280.0,
+     160.0
+    ],
+    "size": [
+     140.0,
+     35,
+     90
+    ]
+   },
+   {
+    "op": "add",
+    "type": "item",
+    "id": "threshold",
+    "pos": [
+     180.0,
+     160.0
+    ],
+    "z": 0,
+    "size": [
+     60,
+     25,
+     25
+    ]
+   }
+  ],
+  "summary": {
+   "reuse": 1,
+   "add": 4,
+   "remove": 0,
+   "edit": 0,
+   "reuse_ids": [
+    "side_table"
+   ],
+   "add_ids": [
+    "nook_left",
+    "nook_right",
+    "nook_front",
+    "threshold"
+   ],
+   "remove_ids": [],
+   "edit_ids": []
+  },
+  "text": [
+   "move 'side_table' [382.5, 32.5] -> [400, 200]",
+   "add low_shelf 'nook_left' at [132.5, 72.5]",
+   "add low_shelf 'nook_right' at [367.5, 72.5]",
+   "add low_shelf 'nook_front' at [280, 160]",
+   "add item 'threshold' at [180, 160]"
+  ]
+ },
+ "precheck": [
+  {
+   "rule": "walk",
+   "object": null,
+   "body": "child",
+   "target": "the sleeping nook",
+   "at": [
+    210.0,
+    115.0
+   ],
+   "pinch": [
+    202.5,
+    147.5
+   ],
+   "blocked_by": [
+    "nook_front",
+    "threshold"
+   ],
+   "gap_cm": 0.0,
+   "need_cm": 36,
+   "msg": "child cannot reach the sleeping nook from the door: the tightest point is about (202, 148), a 0 cm gap for a body 36 cm wide, between nook_front, threshold",
+   "stage": "walk"
+  }
+ ],
+ "defaults_used": {},
+ "attempts": [
+  {
+   "n": 1,
+   "api_retries": 0,
+   "retry_log": [],
+   "status": "accepted",
+   "errors": [],
+   "plan": {
+    "notes": "Keep the nook; move the 25 cm threshold out of its entrance so the child can walk in again.",
+    "ops": [
+     {
+      "op": "move",
+      "id": "threshold",
+      "pos": [
+       180,
+       215
+      ]
+     }
+    ]
+   },
+   "summary": {
+    "reuse": 0,
+    "add": 0,
+    "remove": 0,
+    "edit": 1,
+    "reuse_ids": [],
+    "add_ids": [],
+    "remove_ids": [],
+    "edit_ids": [
+     "threshold"
+    ]
+   }
+  }
+ ],
+ "result": {
+  "reuse": 0,
+  "add": 0,
+  "remove": 0,
+  "edit": 1,
+  "reuse_ids": [],
+  "add_ids": [],
+  "remove_ids": [],
+  "moved_existing": [],
+  "errors": []
+ },
+ "failure_rules": "none",
+ "elapsed_s": 5.55
+}

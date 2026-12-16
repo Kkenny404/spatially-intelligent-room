@@ -1,0 +1,83 @@
+{
+ "stage": "editing",
+ "index": 2,
+ "chain": "replay",
+ "request": "Friends are staying for the weekend, and one of them sleeps in this room.\nThe sofa becomes a guest bed for two nights. Make the space around the sofa work as a sleeping place:\n- keep the sofa where it is (it is the bed) and repurpose it accordingly;\n- move the coffee table away from the sofa, to the far side of the room near the desk;\n- a side table beside the bed helps, but move something that is already here instead of adding;\n- do not add any furniture if you can avoid it, and do not add a bed (there is no bed type).\nKeep the room walkable: an adult and a child must both still get from the door to the sofa.",
+ "targets": [
+  {
+   "body": "adult",
+   "object": "sofa"
+  },
+  {
+   "body": "child",
+   "object": "sofa"
+  }
+ ],
+ "plan_source": "reference:specs/plans/editing.json",
+ "setup": null,
+ "precheck": [],
+ "defaults_used": {},
+ "attempts": [
+  {
+   "n": 1,
+   "api_retries": 0,
+   "retry_log": [],
+   "status": "accepted",
+   "errors": [],
+   "plan": {
+    "notes": "Guest bed for the weekend: the sofa is repurposed as a bed, the coffee table moves to the far side of the room, and the side table stays as a bedside table.",
+    "ops": [
+     {
+      "op": "repurpose",
+      "id": "sofa",
+      "role": "guest bed for the weekend",
+      "capabilities": [
+       "lie_down",
+       "place_items"
+      ]
+     },
+     {
+      "op": "move",
+      "id": "coffee",
+      "pos": [
+       330,
+       250
+      ]
+     }
+    ]
+   },
+   "summary": {
+    "reuse": 2,
+    "add": 0,
+    "remove": 0,
+    "edit": 0,
+    "reuse_ids": [
+     "sofa",
+     "coffee"
+    ],
+    "add_ids": [],
+    "remove_ids": [],
+    "edit_ids": []
+   }
+  }
+ ],
+ "result": {
+  "reuse": 2,
+  "add": 0,
+  "remove": 0,
+  "edit": 0,
+  "reuse_ids": [
+   "sofa",
+   "coffee"
+  ],
+  "add_ids": [],
+  "remove_ids": [],
+  "moved_existing": [
+   "sofa",
+   "coffee"
+  ],
+  "errors": []
+ },
+ "failure_rules": "none",
+ "elapsed_s": 3.92
+}

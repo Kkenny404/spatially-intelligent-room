@@ -1,0 +1,719 @@
+{
+ "stage": "creation",
+ "index": 1,
+ "chain": "replay",
+ "request": "Furnish this empty room as a small study and sitting room.\nRoom: 480 cm deep (x) by 420 cm wide (y). The door is in the x = 0 wall at y 30-110; x = 480 is the\nback wall, y = 0 the left wall, y = 420 the right wall.\nAdd these pieces exactly as given — the ids, pos, yaw and size below are the mockup, so do not rotate\nor resize them:\n- tall bookshelf, id \"shelf\": type tall_shelf, pos [462.5, 210], yaw 0, size [35, 180, 255]\n  (flat against the back wall);\n- wall shelf, id \"wall_shelf\": type wall_shelf, pos [468.5, 362.5], z 187, yaw 0, size [23, 105, 3],\n  params {\"spot_name\": \"wall\"} (so its spots are spot_wall_a and spot_wall_b);\n- desk, id \"desk\": pos [398.5, 380], yaw 0, size [117, 70, 75];\n- chair, id \"chair\": pos [396, 318], yaw 115, size [40, 40, 90] (turned to face the desk);\n- rug, id \"rug\": pos [250, 165], yaw 0, size [210, 210, 1];\n- sofa, id \"sofa\": pos [250, 45], yaw 0, size [200, 90, 85] (back to the y = 0 wall, facing +y);\n- coffee table, id \"coffee\": pos [250, 170], yaw 0, size [90, 60, 45];\n- side table, id \"side_table\": pos [382.5, 32.5], yaw 0, size [45, 45, 55];\n- floor lamp, id \"lamp\": pos [445, 30], yaw 0, size [36, 36, 165].\nKeep each type's default style and params unless you want to change them.\nThen add these items, in this order, on the spots the furniture creates (ops are applied in order):\n- \"red_book\" on spot_shelf2_a, \"blue_book\" on spot_shelf2_b, \"yellow_box\" on spot_shelf3_c,\n  \"lime_book\" on spot_shelf5_b — items, any of the four allowed shapes;\n- \"purple_vase\" on spot_wall_b;\n- \"green_mug\" on spot_desk_1, \"pink_cone\" on spot_coffee_1, \"orange_ball\" on spot_sofa_2;\n- \"teal_box\" at [170, 245] z 1, \"brown_box\" at [250, 360] on the floor (z 0).\nUse these ids exactly; the demo checks them.",
+ "targets": [
+  {
+   "body": "adult",
+   "object": "sofa"
+  },
+  {
+   "body": "child",
+   "object": "sofa"
+  }
+ ],
+ "plan_source": "reference:specs/plans/creation.json",
+ "setup": null,
+ "precheck": [],
+ "defaults_used": {},
+ "attempts": [
+  {
+   "n": 1,
+   "api_retries": 0,
+   "retry_log": [],
+   "status": "accepted",
+   "errors": [],
+   "plan": {
+    "notes": "Reference creation plan: the v3 study rebuilt from the same shell, used by --replay.",
+    "ops": [
+     {
+      "op": "add",
+      "type": "tall_shelf",
+      "id": "shelf",
+      "pos": [
+       462.5,
+       210.0
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       35,
+       180,
+       255
+      ],
+      "style": {
+       "main": "wood"
+      },
+      "params": {
+       "boards": [
+        35,
+        80,
+        125,
+        170,
+        215
+       ],
+       "spot_y": [
+        -60.0,
+        0.0,
+        60.0
+       ],
+       "thick": 3,
+       "spot_name": "shelf"
+      },
+      "role": "bookshelf",
+      "capabilities": [
+       "storage",
+       "place_items",
+       "cat_perch"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "wall_shelf",
+      "id": "wall_shelf",
+      "pos": [
+       468.5,
+       362.5
+      ],
+      "yaw": 0,
+      "z": 187,
+      "size": [
+       23,
+       105,
+       3
+      ],
+      "style": {
+       "main": "wood"
+      },
+      "params": {
+       "spot_y": [
+        -27.5,
+        27.5
+       ],
+       "spot_name": "wall"
+      },
+      "role": "floating shelf",
+      "capabilities": [
+       "place_items",
+       "display",
+       "cat_perch"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "desk",
+      "id": "desk",
+      "pos": [
+       398.5,
+       380.0
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       117,
+       70,
+       75
+      ],
+      "style": {
+       "main": "wood"
+      },
+      "params": {
+       "thick": 4,
+       "leg": 5,
+       "spots": [
+        [
+         -33.5,
+         5.0
+        ],
+        [
+         6.5,
+         5.0
+        ],
+        [
+         41.5,
+         5.0
+        ]
+       ],
+       "spot_name": "desk"
+      },
+      "role": "desk",
+      "capabilities": [
+       "work_surface",
+       "place_items",
+       "cat_perch"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "chair",
+      "id": "chair",
+      "pos": [
+       396,
+       318
+      ],
+      "yaw": 115.0,
+      "z": 0,
+      "size": [
+       40,
+       40,
+       90
+      ],
+      "style": {
+       "main": "light_wood"
+      },
+      "params": {
+       "seat": 46
+      },
+      "role": "desk chair",
+      "capabilities": [
+       "sit"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "rug",
+      "id": "rug",
+      "pos": [
+       250.0,
+       165.0
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       210,
+       210,
+       1
+      ],
+      "style": {
+       "main": "rug"
+      },
+      "params": {},
+      "role": "rug",
+      "capabilities": [
+       "floor_cover"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "sofa",
+      "id": "sofa",
+      "pos": [
+       250.0,
+       45.0
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       200,
+       90,
+       85
+      ],
+      "style": {
+       "main": "sofa",
+       "accent": "cushion"
+      },
+      "params": {
+       "seat": 45,
+       "back_depth": 20,
+       "spots": [
+        [
+         -60.0,
+         15.0
+        ],
+        [
+         0.0,
+         15.0
+        ],
+        [
+         60.0,
+         15.0
+        ]
+       ],
+       "spot_name": "sofa"
+      },
+      "role": "sofa",
+      "capabilities": [
+       "sit",
+       "lie_down",
+       "place_items",
+       "cat_perch"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "coffee_table",
+      "id": "coffee",
+      "pos": [
+       250.0,
+       170.0
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       90,
+       60,
+       45
+      ],
+      "style": {
+       "main": "light_wood"
+      },
+      "params": {
+       "thick": 4,
+       "leg": 5,
+       "spots": [
+        [
+         -20.0,
+         0.0
+        ],
+        [
+         20.0,
+         0.0
+        ]
+       ],
+       "spot_name": "coffee"
+      },
+      "role": "coffee table",
+      "capabilities": [
+       "place_items",
+       "cat_perch"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "side_table",
+      "id": "side_table",
+      "pos": [
+       382.5,
+       32.5
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       45,
+       45,
+       55
+      ],
+      "style": {
+       "main": "wood"
+      },
+      "params": {
+       "thick": 4,
+       "leg": 5,
+       "spots": [
+        [
+         -0.5,
+         -0.5
+        ]
+       ],
+       "spot_name": "side"
+      },
+      "role": "side table",
+      "capabilities": [
+       "place_items",
+       "cat_perch"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "floor_lamp",
+      "id": "lamp",
+      "pos": [
+       445,
+       30
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       36,
+       36,
+       165
+      ],
+      "style": {
+       "main": "metal",
+       "accent": "lamp_shade"
+      },
+      "params": {},
+      "role": "reading light",
+      "capabilities": [
+       "light"
+      ]
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "red_book",
+      "pos": [
+       462.5,
+       150.0
+      ],
+      "yaw": 0,
+      "z": 80,
+      "size": [
+       22.0,
+       30.0,
+       6.0
+      ],
+      "style": {
+       "main": [
+        0.8,
+        0.05,
+        0.05
+       ]
+      },
+      "params": {
+       "shape": "cube"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_shelf2_a"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "blue_book",
+      "pos": [
+       462.5,
+       210.0
+      ],
+      "yaw": 0,
+      "z": 80,
+      "size": [
+       22.0,
+       30.0,
+       6.0
+      ],
+      "style": {
+       "main": [
+        0.05,
+        0.15,
+        0.8
+       ]
+      },
+      "params": {
+       "shape": "cube"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_shelf2_b"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "yellow_box",
+      "pos": [
+       462.5,
+       270.0
+      ],
+      "yaw": 0,
+      "z": 125,
+      "size": [
+       25.0,
+       25.0,
+       18.0
+      ],
+      "style": {
+       "main": [
+        0.9,
+        0.75,
+        0.05
+       ]
+      },
+      "params": {
+       "shape": "cube"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_shelf3_c"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "lime_book",
+      "pos": [
+       462.5,
+       210.0
+      ],
+      "yaw": 0,
+      "z": 215,
+      "size": [
+       22.0,
+       30.0,
+       6.0
+      ],
+      "style": {
+       "main": [
+        0.45,
+        0.85,
+        0.1
+       ]
+      },
+      "params": {
+       "shape": "cube"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_shelf5_b"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "purple_vase",
+      "pos": [
+       468.5,
+       390.0
+      ],
+      "yaw": 0,
+      "z": 190,
+      "size": [
+       14.0,
+       14.0,
+       30.0
+      ],
+      "style": {
+       "main": [
+        0.45,
+        0.1,
+        0.6
+       ]
+      },
+      "params": {
+       "shape": "cylinder"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_wall_b"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "green_mug",
+      "pos": [
+       365.0,
+       385.0
+      ],
+      "yaw": 0,
+      "z": 75,
+      "size": [
+       12.0,
+       12.0,
+       14.0
+      ],
+      "style": {
+       "main": [
+        0.1,
+        0.6,
+        0.15
+       ]
+      },
+      "params": {
+       "shape": "cylinder"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_desk_1"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "pink_cone",
+      "pos": [
+       230.0,
+       170.0
+      ],
+      "yaw": 0,
+      "z": 45,
+      "size": [
+       20.0,
+       20.0,
+       25.0
+      ],
+      "style": {
+       "main": [
+        0.95,
+        0.4,
+        0.6
+       ]
+      },
+      "params": {
+       "shape": "cone"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_coffee_1"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "orange_ball",
+      "pos": [
+       250.0,
+       60.0
+      ],
+      "yaw": 0,
+      "z": 45,
+      "size": [
+       18.0,
+       18.0,
+       18.0
+      ],
+      "style": {
+       "main": [
+        0.95,
+        0.4,
+        0.02
+       ]
+      },
+      "params": {
+       "shape": "sphere"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_sofa_2"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "teal_box",
+      "pos": [
+       170,
+       245
+      ],
+      "yaw": 0,
+      "z": 1,
+      "size": [
+       30.0,
+       30.0,
+       30.0
+      ],
+      "style": {
+       "main": [
+        0.05,
+        0.5,
+        0.5
+       ]
+      },
+      "params": {
+       "shape": "cube"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_floor_4"
+     },
+     {
+      "op": "add",
+      "type": "item",
+      "id": "brown_box",
+      "pos": [
+       250,
+       360
+      ],
+      "yaw": 0,
+      "z": 0,
+      "size": [
+       40.0,
+       30.0,
+       25.0
+      ],
+      "style": {
+       "main": [
+        0.4,
+        0.22,
+        0.1
+       ]
+      },
+      "params": {
+       "shape": "cube"
+      },
+      "role": "object",
+      "capabilities": [
+       "movable"
+      ],
+      "on": "spot_floor_3"
+     }
+    ]
+   },
+   "summary": {
+    "reuse": 0,
+    "add": 19,
+    "remove": 0,
+    "edit": 0,
+    "reuse_ids": [],
+    "add_ids": [
+     "shelf",
+     "wall_shelf",
+     "desk",
+     "chair",
+     "rug",
+     "sofa",
+     "coffee",
+     "side_table",
+     "lamp",
+     "red_book",
+     "blue_book",
+     "yellow_box",
+     "lime_book",
+     "purple_vase",
+     "green_mug",
+     "pink_cone",
+     "orange_ball",
+     "teal_box",
+     "brown_box"
+    ],
+    "remove_ids": [],
+    "edit_ids": []
+   }
+  }
+ ],
+ "result": {
+  "reuse": 0,
+  "add": 19,
+  "remove": 0,
+  "edit": 0,
+  "reuse_ids": [],
+  "add_ids": [
+   "shelf",
+   "wall_shelf",
+   "desk",
+   "chair",
+   "rug",
+   "sofa",
+   "coffee",
+   "side_table",
+   "lamp",
+   "red_book",
+   "blue_book",
+   "yellow_box",
+   "lime_book",
+   "purple_vase",
+   "green_mug",
+   "pink_cone",
+   "orange_ball",
+   "teal_box",
+   "brown_box"
+  ],
+  "remove_ids": [],
+  "moved_existing": [],
+  "errors": []
+ },
+ "failure_rules": "none",
+ "elapsed_s": 3.62
+}

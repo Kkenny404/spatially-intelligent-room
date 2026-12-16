@@ -1,0 +1,18 @@
+{
+ "stage": "adaptation",
+ "source": "reference:specs/plans/adaptation.json",
+ "attempt": 1,
+ "plan": {
+  "notes": "Keep the nook; move the 25 cm threshold out of its entrance so the child can walk in again.",
+  "ops": [
+   {
+    "op": "move",
+    "id": "threshold",
+    "pos": [
+     180,
+     215
+    ]
+   }
+  ]
+ }
+}
